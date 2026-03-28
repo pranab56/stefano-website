@@ -1,8 +1,8 @@
 'use client';
 
 import { ChevronRight, Sparkles } from 'lucide-react';
-import Link from 'next/link';
 import Image from 'next/image';
+import Link from 'next/link';
 
 const WineGlassIcon = ({ className = "" }: { className?: string }) => (
   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className={className}>
@@ -35,7 +35,7 @@ const categories = [
     id: 4,
     title: 'Premium Sake',
     count: '324 bottles',
-    image: 'https://images.unsplash.com/photo-1616422830883-206e2ea55da0?q=80&w=800',
+    image: 'https://images.unsplash.com/photo-1599940824399-b87987ceb72a?q=80&w=800',
   },
   {
     id: 5,

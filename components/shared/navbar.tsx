@@ -76,7 +76,7 @@ export function Navbar() {
               onClick={() => setIsSearchOpen(true)}
               className="text-[#8F95A0] hover:text-[#2C2E33] transition-colors"
             >
-              <Search className="w-5 h-5" strokeWidth={1.5} />
+              <Search className="w-5 h-5 cursor-pointer" strokeWidth={1.5} />
             </button>
             <Link href="/wishlist" className="text-[#8F95A0] hover:text-[#2C2E33] transition-colors">
               <Heart className="w-5 h-5" strokeWidth={1.5} />
@@ -132,9 +132,9 @@ export function Navbar() {
                 <div className="flex items-center gap-6 pt-4 border-t border-gray-100">
                   <button
                     onClick={() => { setIsOpen(false); setIsSearchOpen(true); }}
-                    className="text-[#8F95A0] hover:text-[#2C2E33] transition-colors flex items-center gap-2"
+                    className="text-[#8F95A0] cursor-pointer hover:text-[#2C2E33] transition-colors flex items-center gap-2"
                   >
-                    <Search className="w-5 h-5" strokeWidth={1.5} /> Search
+                    <Search className="w-5 h-5 cursor-pointer" strokeWidth={1.5} /> Search
                   </button>
                   <Link href="/wishlist" onClick={() => setIsOpen(false)} className="text-[#8F95A0] hover:text-[#2C2E33] transition-colors flex items-center gap-2">
                     <Heart className="w-5 h-5" strokeWidth={1.5} /> Wishlist

@@ -15,6 +15,8 @@ const registerSchema = z.object({
 
 type RegisterFormValues = z.infer<typeof registerSchema>;
 
+import AgeVerification from "@/components/shared/AgeVerification";
+
 export default function RegisterPage() {
   const {
     register,
@@ -37,6 +39,7 @@ export default function RegisterPage() {
 
   return (
     <div className="min-h-screen grid grid-cols-1 lg:grid-cols-2 bg-[#FDFBF7]">
+      <AgeVerification />
       
       {/* Left Column: Register Form */}
       <div className="flex flex-col items-center justify-center p-8 lg:p-20 relative min-h-screen">
